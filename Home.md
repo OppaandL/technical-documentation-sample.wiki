@@ -128,20 +128,27 @@ To further customize and enhance your CyberFox instance, you can consider the fo
 ### Configuring CyberFox Extensions To install and configure CyberFox Extensions: 
 
 1. **Install Extension Manager**: Install the CyberFox Extension Manager: 
+
 `bash sudo apt install -y cyberfox-extension-manager`
 
-2. **Add Extensions**: Use the following command to add new extensions: 
+2. **Add Extensions**: Use the following command to add new extensions:
+ 
 `bash cyberfox-extension-manager add <extension-name>`
 
 3. **Configure Extensions**: Configure installed extensions as needed: 
+
 `bash cyberfox-extension-manager configure <extension-name>`
+
 Please refer to the full guide with screenshots at the [Configuring CyberFox Extensions page](https://example.com/configuring-cyberfox-extensions). 
 
 ### Setting Up Automated Backups To ensure your data is safe, set up automated backups: 
+
 1. **Install Backup Tools**: 
+
 `bash sudo apt install -y cyberfox-backup-tool` 
 
 2. **Configure Backup Schedule**: 
+
 `bash cyberfox-backup-tool configure --schedule daily`
 
 Please refer to the full guide with screenshots at the [Setting Up Automated Backups page](https://example.com/setting-up-automated-backups). 
@@ -149,9 +156,11 @@ Please refer to the full guide with screenshots at the [Setting Up Automated Bac
 ### Monitoring and Alerts To keep track of your instance's performance: 
 
 1. **Install Monitoring Tools**: 
+
 `bash sudo apt install -y cyberfox-monitoring-tools `
 
 2. **Set Up Alerts**: 
+
 `bash cyberfox-monitoring configure --alerts email`
 
 Please refer to the full guide with screenshots at the [Monitoring and Alerts page](https://example.com/monitoring-and-alerts).
